@@ -4,7 +4,6 @@ require "stringio"
 
 module Storage
 class Ftp < Base
-
     # Load FTP configuration from environment variables
     def initialize
       @host = ENV.fetch("FTP_HOST")
@@ -70,7 +69,5 @@ class Ftp < Base
         raise ArgumentError, "Invalid storage key"
       end
     end
-
-  end
 end
-
+end

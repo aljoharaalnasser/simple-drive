@@ -1,6 +1,5 @@
 module Storage
   class Factory
-
     # Create the appropriate storage backend
     def self.build(backend = ENV.fetch("STORAGE_BACKEND", "local"))
       case backend
@@ -18,9 +17,9 @@ module Storage
       when "s3"
         S3.new
 
-     when "ftp"
+      when "ftp"
   Ftp.new
-  
+
       else
         raise ArgumentError, "Unsupported storage backend"
       end

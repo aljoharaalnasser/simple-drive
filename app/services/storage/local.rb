@@ -1,8 +1,8 @@
 require "fileutils"
 
 module Storage
-  class Local < Base #inherits from the storage interface
-    def initialize(directory:) #Sets up the storage directory.
+  class Local < Base # inherits from the storage interface
+    def initialize(directory:) # Sets up the storage directory.
       @directory = directory
       FileUtils.mkdir_p(@directory)
     end

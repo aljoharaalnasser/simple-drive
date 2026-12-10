@@ -6,7 +6,6 @@ require "time"     # Handle timestamps
 
 module Storage
   class S3 < Base # Inherit from the Base storage class
-
     # Load S3 configuration from environment variables
     def initialize
       @endpoint = ENV.fetch("S3_ENDPOINT") # Server URL
@@ -37,7 +36,6 @@ module Storage
 
     # Send an HTTP request to the S3 server
     def request(method, key, data = "")
-
       # Encode the key so it can safely be used in a URL
       encoded_key = key.split("/", -1).map do |part|
         URI.encode_www_form_component(part).gsub("+", "%20").gsub("%7E", "~").gsub("*", "%2A")
@@ -78,9 +76,8 @@ module Storage
 
       response
     end
-        # Generate the authentication signature for S3
+    # Generate the authentication signature for S3
     def sign_request(request, uri, data)
-
       # Generate the current UTC date and time
       now = Time.now.utc
       timestamp = now.strftime("%Y%m%dT%H%M%SZ")
@@ -145,6 +142,5 @@ module Storage
     def hmac(key, data)
       OpenSSL::HMAC.digest("SHA256", key, data)
     end
-
   end
 end

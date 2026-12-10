@@ -2,7 +2,6 @@ require "test_helper"
 require "securerandom"
 
 class S3StorageTest < ActiveSupport::TestCase
-
   setup do
     # Only run when S3 testing is enabled
     skip "S3 testing is disabled" unless ENV["RUN_S3_TESTS"] == "true"

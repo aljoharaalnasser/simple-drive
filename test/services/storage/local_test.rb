@@ -2,7 +2,6 @@ require "test_helper"
 require "tmpdir"
 
 class LocalStorageTest < ActiveSupport::TestCase
-
   setup do
     # Create a temporary directory for testing
     @directory = Dir.mktmpdir

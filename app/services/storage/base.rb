@@ -1,5 +1,5 @@
-module Storage # each backend must implement its own version of these 3 methods 
-    #its like an abstract class in java 
+module Storage # each backend must implement its own version of these 3 methods
+  # its like an abstract class in java
   class Base
     def store(key, data)
       raise NotImplementedError

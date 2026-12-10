@@ -1,6 +1,5 @@
 module Storage
   class Database < Base
-
     # Store binary data in the separate stored_blobs table
     def store(key, data)
       # Suppress SQL debug logs to protect sensitive blob content
@@ -18,6 +17,5 @@ module Storage
     def delete(key)
       StoredBlob.where(storage_key: key).delete_all
     end
-
   end
 end

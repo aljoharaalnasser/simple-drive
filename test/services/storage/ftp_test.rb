@@ -3,7 +3,6 @@ require "test_helper"
 require "securerandom"
 
 class Storage::FtpTest < ActiveSupport::TestCase
-
   setup do
     skip "FTP tests are disabled" unless ENV["RUN_FTP_TESTS"] == "true"
 
@@ -55,5 +54,4 @@ class Storage::FtpTest < ActiveSupport::TestCase
       @storage.store("../unsafe-file", "Test")
     end
   end
-
 end

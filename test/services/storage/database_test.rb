@@ -2,7 +2,6 @@ require "test_helper"
 
 module Storage
   class DatabaseTest < ActiveSupport::TestCase
-
     setup do
       @storage = Storage::Database.new
       @key = SecureRandom.uuid
@@ -39,6 +38,5 @@ module Storage
 
       assert_equal binary_data, @storage.retrieve(@key)
     end
-
   end
 end

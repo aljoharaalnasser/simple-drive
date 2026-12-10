@@ -2,7 +2,6 @@ require "test_helper"
 require "base64"
 
 class BlobsTest < ActionDispatch::IntegrationTest
-
   setup do
     # Save the original environment settings
     @original_token = ENV["API_TOKEN"]
