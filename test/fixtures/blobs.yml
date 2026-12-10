@@ -1,0 +1,11 @@
+one:
+  identifier: fixture-blob-one
+  size: 5
+  storage_backend: database
+  storage_key: fixture-key-one
+
+two:
+  identifier: fixture-blob-two
+  size: 5
+  storage_backend: database
+  storage_key: fixture-key-two

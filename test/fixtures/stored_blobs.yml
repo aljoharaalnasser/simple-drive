@@ -1,0 +1,8 @@
+one:
+  storage_key: fixture-key-one
+  data: "Hello"
+
+two:
+  storage_key: fixture-key-two
+  data: "World"
+  
